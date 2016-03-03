@@ -13,7 +13,7 @@ sudo php5enmod mcrypt && sudo service apache2 restart
 
 --get the latest HydroServer Lite Files and then move them into the html folder  
 sudo apt-get install git  
-git clone https://git.codeplex.com/hydroserverlite ~/hydroserverlite  
+git clone https://github.com/HydroServerLite/master.git ~/hydroserverlite  
 sudo mv ~/hydroserverlite /var/www/html/hydroserverlite
 
 --setup the MySQL Database (instead of ROOT_PASSWORD use your real mysql root password!)  
