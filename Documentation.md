@@ -67,4 +67,4 @@ Brigham Young University has participated in internationalizing and updating the
 
 HIS Central is a catalogue of public websites (Hydroservers) with published hydrological and water quality data. When your organization’s HydroServer is registered at HIS Central, users from other schools and organizations can find it easily and compare your results with data from other organizations in your area.
 
-The registration tutorial (pdf) shows step-by step registration.
+The [(pdf)](https://github.com/HydroServerLite/master/blob/raw-files/HydroServer_Registration_HISCentral.pdf) shows step-by step registration.
