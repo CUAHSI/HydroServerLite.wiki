@@ -1,4 +1,4 @@
-# ## Citation
+# Citation
 
 The following manuscripts are useful to learn more about HydroServer Lite and are appropriate to use for citations in your publications:
 
