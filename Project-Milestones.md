@@ -125,8 +125,7 @@ Integration with CUAHSI HIS
 
 Page for registering at HIS Central - Add Documentation on help page done [Documentation Page](https://github.com/CUAHSI/HydroServerLite/wiki/Documentation)
 
-Page for updating HIS Central - Add Documentation on help page [Documentation Page]
-(https://github.com/CUAHSI/HydroServerLite/wiki/Documentation)
+Page for updating HIS Central - Add Documentation on help page [Documentation Page](https://github.com/CUAHSI/HydroServerLite/wiki/Documentation)
 
 Internationalization
 
