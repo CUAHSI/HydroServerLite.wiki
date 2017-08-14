@@ -50,7 +50,7 @@ http://localhost/hydroserverlite/index.php/default/home/installation
 -- Click "Save Settings".  
 YOUR Private Linux HydroServer installation is complete!  
 
-See also the detailed [installation tutorial](https://github.com/CUAHSI/HydroServerLite/blob/master/HydroserverLite_Documentation.pdf?raw=true). Updated November 1, 2012.  
+See also the detailed [installation tutorial](https://github.com/CUAHSI/HydroServerLite/blob/master/HydroServer.Lite.Installation.Guide.pdf?raw=true). Updated November 1, 2012.  
 
 CUSTOM BANNERS: Once you have installed your HydroServer Lite software, you may want to replace the default banner with something customized for your site. You can replace the default banner file by uploading (through FTP or otherwise) a custom banner to replace this file: client/images/WebClientBanner.png. A free collection of 29 sample banners you can use or customize as needed is here. Make sure to rename the file as "WebClientBanner.png" before uploading it so that the software will find it.  
 
@@ -59,7 +59,8 @@ CUSTOM BANNERS: Once you have installed your HydroServer Lite software, you may 
 
 # Setup a HydroServer Lite on worldwater.byu.edu
 
-Brigham Young University has participated in internationalizing and updating the code for HydroServer Lite. They provide an instance of HydroServer Lite to be used as a trial (a "sandbox") for new users to become familiar with the system at worldwater.byu.edu. They also provide hosting capabilities on their server. Please use this [step-by-step guide](https://github.com/HydroServerLite/master/blob/master/Setting.up.an.Instance.of.HydroServer.Lite.on.the.World.Water.Project.at.BYU.pdf) to set up an instance at the World Water Project at BYU.
+Brigham Young University has participated in internationalizing and updating the code for HydroServer Lite. They provide an instance of HydroServer Lite to be used as a trial (a "sandbox") for new users to become familiar with the system at worldwater.byu.edu. They also provide hosting capabilities on their server. Please use this [step-by-step guide](
+https://github.com/CUAHSI/HydroServerLite/blob/master/Setting.up.an.Instance.of.HydroServer.Lite.on.the.World.Water.Project.at.BYU.pdf?raw=true) to set up an instance at the World Water Project at BYU.
 
 ****************************************************************************
 
