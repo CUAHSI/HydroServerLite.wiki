@@ -68,4 +68,4 @@ https://github.com/CUAHSI/HydroServerLite/blob/master/Setting.up.an.Instance.of.
 
 HIS Central is a catalogue of public websites (Hydroservers) with published hydrological and water quality data. When your organization’s HydroServer is registered at HIS Central, users from other schools and organizations can find it easily and compare your results with data from other organizations in your area.
 
-The following [(pdf)](https://github.com/HydroServerLite/master/blob/raw-files/HydroServer_Registration_HISCentral.pdf) shows you a step-by step process for registering on HIS central.
+The following [(pdf)](https://github.com/CUAHSI/HydroServerLite/blob/master/HydroServer_Registration_HISCentral.pdf?raw=true) shows you a step-by step process for registering on HIS central.
